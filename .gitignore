@@ -1,3 +1,7 @@
-.env
 __pycache__/
-venv/
+
+openai/.env
+openai/venv/
+
+langchain_openai/.env
+langchain_openai/venv/
