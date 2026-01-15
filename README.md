@@ -1,0 +1,1 @@
+This repo have all that I know about AI and what I know to use.
