@@ -7,7 +7,7 @@ import os
 
 load_dotenv()  
 
-secret_key = os.getenv("OPENAI_KEY")
+secret_key = os.getenv("OPENAI_API_KEY")
 
 client = OpenAI(
     api_key=secret_key

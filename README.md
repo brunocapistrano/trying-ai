@@ -1,1 +1,1 @@
-This repo have all that I know about AI and what I know to use.
+This repository contains everything I know about AI and how I know how to use it.

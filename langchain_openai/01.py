@@ -5,7 +5,7 @@ from langchain_openai import OpenAI, ChatOpenAI
 
 
 load_dotenv()
-os.environ['OPENAI_API_KEY'] = os.getenv("OPENAI_KEY")
+os.environ['OPENAI_API_KEY'] = os.getenv("OPENAI_API_KEY")
 
 # model = OpenAI()
 
